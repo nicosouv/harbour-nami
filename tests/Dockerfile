@@ -8,6 +8,7 @@ RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       qtbase5-dev \
       qtdeclarative5-dev \
+      qml-module-qtquick2 \
       libqt5sql5-sqlite \
       libssl-dev \
       libopencv-dev \

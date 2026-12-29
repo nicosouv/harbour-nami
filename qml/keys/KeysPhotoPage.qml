@@ -71,17 +71,10 @@ Page {
         }
     }
 
-    // Once the list is laid out: before, its range strictly enforced, it
-    // settles on the first photo whatever it is told
-    Timer {
-        interval: 1
-        running: true
-        onTriggered: {
-            list.currentIndex = page.start
-            list.positionViewAtIndex(page.start, ListView.Beginning)
-            list.highlightMoveDuration = 150
-            list.opacity = 1
-        }
+    Component.onCompleted: {
+        list.currentIndex = start
+        list.positionViewAtIndex(start, ListView.Beginning)
+        list.highlightMoveDuration = 150
     }
 
     PhotoShareAction {
@@ -130,7 +123,6 @@ Page {
             highlightRangeMode: ListView.StrictlyEnforceRange
             // Straight to the photo that was opened, then a slide
             highlightMoveDuration: 0
-            opacity: 0
             boundsBehavior: Flickable.StopAtBounds
             model: page.photos
 

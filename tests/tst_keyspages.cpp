@@ -9,6 +9,7 @@
 #include <QQmlComponent>
 #include <QQmlContext>
 #include <QQmlEngine>
+#include <QQmlProperty>
 #include <QQuickImageProvider>
 #include <QQuickItem>
 #include <QQuickWindow>
@@ -365,7 +366,8 @@ private:
         QObject *object = component.beginCreate(m_engine->rootContext());
         QVERIFY2(object, qPrintable(component.errorString()));
         for (auto it = with.begin(); it != with.end(); ++it) {
-            object->setProperty(qPrintable(it.key()), it.value());
+            // Unlike setProperty(), takes the default's binding away, as a push does
+            QVERIFY(QQmlProperty::write(object, it.key(), it.value()));
         }
         QQuickItem *item = qobject_cast<QQuickItem *>(object);
         item->setParentItem(m_window->contentItem());
