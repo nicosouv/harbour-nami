@@ -11,9 +11,10 @@ Rectangle {
         away.restart()
     }
 
-    anchors.centerIn: parent
+    // Over the titles: the next face is already up below
+    anchors.horizontalCenter: parent.horizontalCenter
     width: Math.min(parent.width, words.implicitWidth + 2 * Theme.paddingLarge)
-    height: words.implicitHeight + 2 * Theme.paddingMedium
+    height: Theme.itemSizeExtraSmall
     color: "#17131A"
     opacity: 0
     visible: opacity > 0

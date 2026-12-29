@@ -71,7 +71,13 @@ Page {
         }
     }
 
-    Component.onCompleted: list.positionViewAtIndex(start, ListView.Beginning)
+    // Once the list has its width: before, its range strictly enforced, it
+    // would settle on the first photo
+    Component.onCompleted: {
+        list.currentIndex = start
+        list.positionViewAtIndex(start, ListView.SnapPosition)
+        list.highlightMoveDuration = 150
+    }
 
     PhotoShareAction {
         id: share
@@ -117,9 +123,9 @@ Page {
             orientation: ListView.Horizontal
             snapMode: ListView.SnapOneItem
             highlightRangeMode: ListView.StrictlyEnforceRange
-            highlightMoveDuration: 150
+            // Straight to the photo that was opened, then a slide
+            highlightMoveDuration: 0
             boundsBehavior: Flickable.StopAtBounds
-            currentIndex: page.start
             model: page.photos
 
             delegate: Image {
