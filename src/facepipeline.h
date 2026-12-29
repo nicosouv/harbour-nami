@@ -341,6 +341,12 @@ public:
     Q_INVOKABLE bool ignoreFace(int faceId);
 
     /**
+     * @brief This face is not that person: never suggest nor match them again
+     * @return true if successful
+     */
+    Q_INVOKABLE bool rejectSuggestion(int faceId, int personId);
+
+    /**
      * @brief Get database statistics
      * @return QVariantMap with stats (total_photos, total_faces, total_people, db_size_bytes)
      */
@@ -639,9 +645,12 @@ public:
      *
      * @param styleId Composes with this style instead of the stored one, so
      *        a picker can preview without writing anything down
+     * @param aspect Width over height of the screen it will fill, 0 for the
+     *        style's own
      */
     Q_INVOKABLE QVariantMap composeMemoryClip(int memoryId,
-                                              const QString &styleId = QString());
+                                              const QString &styleId = QString(),
+                                              double aspect = 0.0);
 
     /**
      * @brief Whether this device can write a clip to a file at all
@@ -746,7 +755,8 @@ private:
      * files. QSqlDatabase has thread affinity and this is how the scan has
      * always respected it.
      */
-    Clip buildClip(int memoryId, const QString &styleId, QString *trackPath);
+    Clip buildClip(int memoryId, const QString &styleId, QString *trackPath,
+                   double aspect = 0.0);
 
     void onVideoExportFinished();
 

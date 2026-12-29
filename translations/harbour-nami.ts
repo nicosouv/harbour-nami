@@ -1837,4 +1837,218 @@
         <translation type="unfinished"></translation>
     </message>
 </context>
+<context>
+    <name>KeysHomePage</name>
+    <message>
+        <source>People</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Memories</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Same person as</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Same person as...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Once more to quit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete this person</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Look for new photos</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Never ask about this face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick a name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>See the whole photo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hide this memory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>photo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>photos</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nami could not start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Your photos, by who is in them</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nobody has a name yet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nami looks for faces on this phone. Nothing leaves it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nami will ask you who is who.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scan %1 photos</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeysWho</name>
+    <message>
+        <source>Answer taken back</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Will not be asked again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nobody left to name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New faces will wait for you here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Is this %1?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ignore</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeysMemories</name>
+    <message>
+        <source>Not enough photos to play</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Memories appear as your photos add up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeysPersonPage</name>
+    <message>
+        <source>Open</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeysPhotoPage</name>
+    <message>
+        <source>Not %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open in Gallery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeysNamePage</name>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
 </TS>

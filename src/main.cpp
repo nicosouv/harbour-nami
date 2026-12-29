@@ -11,6 +11,7 @@
 #include <QCoreApplication>
 #include <QTranslator>
 #include <QLocale>
+#include <QScreen>
 
 #include "facepipeline.h"
 #include "facedetector.h"
@@ -18,6 +19,7 @@
 #include "facedatabase.h"
 #include "faceimageprovider.h"
 #include "logging.h"
+#include "backkey.h"
 
 #include <csignal>
 #include <cstring>
@@ -146,6 +148,16 @@ int main(int argc, char *argv[])
 #else
     view->rootContext()->setContextProperty("appVersion", QStringLiteral("dev"));
 #endif
+
+    // The Commodore Callback is a flip phone: a small screen, keys under it
+    const QSize screen = app->primaryScreen()->size();
+    const bool hasKeys = qMax(screen.width(), screen.height()) < 800;
+    BackKey backKey;
+    if (hasKeys) {
+        backKey.watch(view.data());
+    }
+    view->rootContext()->setContextProperty("hasKeys", hasKeys);
+    view->rootContext()->setContextProperty("backKey", &backKey);
 
     // Set QML source
     view->setSource(QUrl::fromLocalFile(appDir + "/qml/harbour-nami.qml"));

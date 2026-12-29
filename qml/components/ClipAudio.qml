@@ -48,6 +48,13 @@ Item {
         positioned = true
     }
 
+    // ms into the clip, not into the track
+    function seekTo(ms) {
+        if (positioned) {
+            audio.seek(startMs + ms)
+        }
+    }
+
     function restart() {
         audio.stop()
         positioned = false

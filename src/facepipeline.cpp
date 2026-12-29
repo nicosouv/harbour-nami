@@ -1012,6 +1012,11 @@ bool FacePipeline::ignoreFace(int faceId)
     return m_database->setFaceIgnored(faceId, true);
 }
 
+bool FacePipeline::rejectSuggestion(int faceId, int personId)
+{
+    return m_initialized && m_database && m_database->addNegativeMatch(faceId, personId);
+}
+
 QVariantList FacePipeline::getUnmappedFaces()
 {
     QVariantList result;
@@ -1720,7 +1725,7 @@ QVariantList FacePipeline::memoryStyles()
 }
 
 Clip FacePipeline::buildClip(int memoryId, const QString &styleId,
-                             QString *trackFile)
+                             QString *trackFile, double aspect)
 {
     if (trackFile) {
         trackFile->clear();
@@ -1739,6 +1744,9 @@ Clip FacePipeline::buildClip(int memoryId, const QString &styleId,
     if (!style.isValid()) {
         // A memory naming a style that no longer exists still has to play
         style = MemoryStyles::byId(MemoryStyles::fallbackId());
+    }
+    if (aspect > 0.0) {
+        style.aspect = aspect;
     }
 
     const QHash<int, QVector<QRectF>> faces = m_database->faceBoxesForMemory(memoryId);
@@ -1768,12 +1776,12 @@ Clip FacePipeline::buildClip(int memoryId, const QString &styleId,
     return MemoryComposer::compose(photos, style, grid);
 }
 
-QVariantMap FacePipeline::composeMemoryClip(int memoryId, const QString &styleId)
+QVariantMap FacePipeline::composeMemoryClip(int memoryId, const QString &styleId, double aspect)
 {
     QVariantMap result;
 
     QString trackFile;
-    const Clip clip = buildClip(memoryId, styleId, &trackFile);
+    const Clip clip = buildClip(memoryId, styleId, &trackFile, aspect);
     if (clip.isEmpty()) {
         return result;
     }

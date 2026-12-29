@@ -117,6 +117,18 @@ target_include_directories(tst_faceimageprovider PRIVATE ${NAMI_SRC})
 target_link_libraries(tst_faceimageprovider Qt5::Core Qt5::Gui Qt5::Quick Qt5::Test)
 add_test(NAME faceimageprovider COMMAND tst_faceimageprovider)
 
+# The flip phone's pages, on a stubbed Silica and a made-up library
+add_executable(tst_keyspages
+    ${CMAKE_CURRENT_LIST_DIR}/tst_keyspages.cpp
+    ${NAMI_SRC}/backkey.h
+)
+target_include_directories(tst_keyspages PRIVATE ${NAMI_SRC})
+target_compile_definitions(tst_keyspages PRIVATE
+    QML_DIR="${CMAKE_CURRENT_LIST_DIR}/../qml" QML_STUB_DIR="${CMAKE_CURRENT_LIST_DIR}/qmlstub")
+target_link_libraries(tst_keyspages Qt5::Core Qt5::Gui Qt5::Quick Qt5::Test)
+add_test(NAME keyspages COMMAND tst_keyspages)
+set_tests_properties(keyspages PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
 # The recognition engine end to end. Off by default: it is the only target
 # that needs OpenCV (>= 4.8, the 4.6 DNN importer cannot read YuNet 2023mar),
 # the ML models and the reference portraits, which is the whole reason the

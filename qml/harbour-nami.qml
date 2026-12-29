@@ -1,11 +1,11 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
-import "pages"
 
 ApplicationWindow {
     id: root
 
-    initialPage: Component { HomePage { } }
+    // hasKeys: a flip phone, all of it done with the keys
+    initialPage: Qt.resolvedUrl(hasKeys ? "keys/KeysHomePage.qml" : "pages/HomePage.qml")
     cover: Qt.resolvedUrl("cover/CoverPage.qml")
     allowedOrientations: defaultAllowedOrientations
 
@@ -16,6 +16,21 @@ ApplicationWindow {
             console.log("Face pipeline initialized successfully")
         } else {
             console.warn("Face pipeline not initialized")
+        }
+    }
+
+    // The flip phone's left key: the page in front goes one step back
+    Connections {
+        target: backKey
+        onAsked: {
+            var page = pageStack.currentPage
+            if (page && page.goBack) {
+                page.goBack()
+            } else if (pageStack.depth > 1) {
+                pageStack.pop()
+            } else {
+                backKey.leave()
+            }
         }
     }
 

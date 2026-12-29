@@ -27,6 +27,7 @@ private slots:
     void missingFolderIsSkipped();
     void danglingLinkIsIgnored();
     void nonRecursiveStaysInTheFolder();
+    void hiddenFolderIsLeftAlone();
 
 private:
     QString path(const QString &relative) const;
@@ -39,6 +40,17 @@ private:
     // expectations are written against its resolved form
     QString m_root;
 };
+
+void TstGalleryScan::hiddenFolderIsLeftAlone()
+{
+    mkdir("Cliche/Originals");
+    touch("Cliche/a.jpg");
+    touch("Cliche/Originals/a.jpg");
+    touch("Cliche/Originals/.nomedia");
+    QCOMPARE(collectGalleryImages({m_root}, true, {}), QStringList{path("Cliche/a.jpg")});
+    QCOMPARE(collectGalleryImages({path("Cliche/Originals")}, true, {}),
+             QStringList{path("Cliche/Originals/a.jpg")});
+}
 
 void TstGalleryScan::init()
 {

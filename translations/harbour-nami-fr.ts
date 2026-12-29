@@ -1838,4 +1838,218 @@
         <translation>Souvenirs</translation>
     </message>
 </context>
+<context>
+    <name>KeysHomePage</name>
+    <message>
+        <source>People</source>
+        <translation>Les gens</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Qui est-ce ?</translation>
+    </message>
+    <message>
+        <source>Memories</source>
+        <translation>Souvenirs</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Renommer</translation>
+    </message>
+    <message>
+        <source>Same person as</source>
+        <translation>La même personne que</translation>
+    </message>
+    <message>
+        <source>Same person as...</source>
+        <translation>La même personne que...</translation>
+    </message>
+    <message>
+        <source>Deleting %1</source>
+        <translation>Suppression de %1</translation>
+    </message>
+    <message>
+        <source>Once more to quit</source>
+        <translation>Encore une fois pour quitter</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Paramètres</translation>
+    </message>
+    <message>
+        <source>Delete this person</source>
+        <translation>Supprimer cette personne</translation>
+    </message>
+    <message>
+        <source>Look for new photos</source>
+        <translation>Analyser les nouvelles photos</translation>
+    </message>
+    <message>
+        <source>Never ask about this face</source>
+        <translation>Ne plus demander pour ce visage</translation>
+    </message>
+    <message>
+        <source>Pick a name</source>
+        <translation>Choisir un prénom</translation>
+    </message>
+    <message>
+        <source>See the whole photo</source>
+        <translation>Voir toute la photo</translation>
+    </message>
+    <message>
+        <source>Hide this memory</source>
+        <translation>Masquer ce souvenir</translation>
+    </message>
+    <message>
+        <source>photo</source>
+        <translation>photo</translation>
+    </message>
+    <message>
+        <source>photos</source>
+        <translation>photos</translation>
+    </message>
+    <message>
+        <source>Nami could not start</source>
+        <translation>Nami n'a pas pu démarrer</translation>
+    </message>
+    <message>
+        <source>Your photos, by who is in them</source>
+        <translation>Vos photos, par personne</translation>
+    </message>
+    <message>
+        <source>Nobody has a name yet</source>
+        <translation>Personne n'a encore de prénom</translation>
+    </message>
+    <message>
+        <source>Nami looks for faces on this phone. Nothing leaves it.</source>
+        <translation>Nami cherche les visages sur ce téléphone. Rien n'en sort.</translation>
+    </message>
+    <message>
+        <source>Nami will ask you who is who.</source>
+        <translation>Nami va vous demander qui est qui.</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Ouvrir</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>Commencer</translation>
+    </message>
+    <message>
+        <source>Scan %1 photos</source>
+        <translation>Analyser %1 photos</translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation>Analyser</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>Pause</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>Lire</translation>
+    </message>
+</context>
+<context>
+    <name>KeysWho</name>
+    <message>
+        <source>Answer taken back</source>
+        <translation>Réponse annulée</translation>
+    </message>
+    <message>
+        <source>Will not be asked again</source>
+        <translation>Ne sera plus demandé</translation>
+    </message>
+    <message>
+        <source>Nobody left to name</source>
+        <translation>Tout le monde est reconnu</translation>
+    </message>
+    <message>
+        <source>New faces will wait for you here.</source>
+        <translation>Les nouveaux visages vous attendront ici.</translation>
+    </message>
+    <message>
+        <source>Is this %1?</source>
+        <translation>C'est %1 ?</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Qui est-ce ?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Oui</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Non</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Prénom</translation>
+    </message>
+    <message>
+        <source>Ignore</source>
+        <translation>Ignorer</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Passer</translation>
+    </message>
+</context>
+<context>
+    <name>KeysMemories</name>
+    <message>
+        <source>Not enough photos to play</source>
+        <translation>Pas assez de photos à lire</translation>
+    </message>
+    <message>
+        <source>Memories appear as your photos add up.</source>
+        <translation>Les souvenirs arrivent avec vos photos.</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPersonPage</name>
+    <message>
+        <source>Open</source>
+        <translation>Ouvrir</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPhotoPage</name>
+    <message>
+        <source>Not %1</source>
+        <translation>Ce n'est pas %1</translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation>Ce n'est pas %1</translation>
+    </message>
+    <message>
+        <source>Open in Gallery</source>
+        <translation>Ouvrir dans la Galerie</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Partager</translation>
+    </message>
+</context>
+<context>
+    <name>KeysNamePage</name>
+    <message>
+        <source>Name</source>
+        <translation>Prénom</translation>
+    </message>
+    <message>
+        <source>New name</source>
+        <translation>Nouveau prénom</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>Choisir</translation>
+    </message>
+</context>
 </TS>

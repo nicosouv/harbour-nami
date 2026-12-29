@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(harbour-nami VERSION 0.9.2 LANGUAGES CXX)
+project(harbour-nami VERSION 0.9.3 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -48,6 +48,7 @@ endif()
 # Sources
 set(SOURCES
     src/main.cpp
+    src/backkey.h
     src/logging.cpp
     src/facedetector.cpp
     src/facerecognizer.cpp

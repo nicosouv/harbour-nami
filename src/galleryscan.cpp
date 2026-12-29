@@ -34,7 +34,11 @@ struct Walk
             }
 
             if (entry.isDir()) {
-                if (!visitedDirs.contains(resolved)) {
+                // A folder that hides from the gallery hides from us too:
+                // Cliché keeps the originals of its photos in one, and each
+                // face would come twice. One picked by hand is still walked.
+                if (!visitedDirs.contains(resolved)
+                        && !QFileInfo::exists(resolved + QStringLiteral("/.nomedia"))) {
                     visitedDirs.insert(resolved);
                     enter(resolved);
                 }

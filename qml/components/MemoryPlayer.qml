@@ -69,6 +69,12 @@ Item {
     function seek(ms) {
         positionMs = Math.max(0, Math.min(durationMs, ms))
         clockReset()
+        // The music comes along. What it last reported is from before the
+        // jump, and must not pull the clock back there.
+        if (audioLoader.item) {
+            audioLoader.item.seekTo(positionMs)
+            lastReportedMs = audioLoader.item.positionMs
+        }
         updateIndex()
     }
 

@@ -1838,4 +1838,218 @@
         <translation>Minner</translation>
     </message>
 </context>
+<context>
+    <name>KeysHomePage</name>
+    <message>
+        <source>People</source>
+        <translation>Personer</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Hvem er dette?</translation>
+    </message>
+    <message>
+        <source>Memories</source>
+        <translation>Minner</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Gi nytt navn</translation>
+    </message>
+    <message>
+        <source>Same person as</source>
+        <translation>Samme person som</translation>
+    </message>
+    <message>
+        <source>Same person as...</source>
+        <translation>Samme person som...</translation>
+    </message>
+    <message>
+        <source>Deleting %1</source>
+        <translation>Sletter %1</translation>
+    </message>
+    <message>
+        <source>Once more to quit</source>
+        <translation>En gang til for å avslutte</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Innstillinger</translation>
+    </message>
+    <message>
+        <source>Delete this person</source>
+        <translation>Slett denne personen</translation>
+    </message>
+    <message>
+        <source>Look for new photos</source>
+        <translation>Se etter nye bilder</translation>
+    </message>
+    <message>
+        <source>Never ask about this face</source>
+        <translation>Aldri spør om dette ansiktet</translation>
+    </message>
+    <message>
+        <source>Pick a name</source>
+        <translation>Velg et navn</translation>
+    </message>
+    <message>
+        <source>See the whole photo</source>
+        <translation>Se hele bildet</translation>
+    </message>
+    <message>
+        <source>Hide this memory</source>
+        <translation>Skjul dette minnet</translation>
+    </message>
+    <message>
+        <source>photo</source>
+        <translation>bilde</translation>
+    </message>
+    <message>
+        <source>photos</source>
+        <translation>bilder</translation>
+    </message>
+    <message>
+        <source>Nami could not start</source>
+        <translation>Nami kunne ikke starte</translation>
+    </message>
+    <message>
+        <source>Your photos, by who is in them</source>
+        <translation>Bildene dine, etter hvem som er med</translation>
+    </message>
+    <message>
+        <source>Nobody has a name yet</source>
+        <translation>Ingen har fått navn ennå</translation>
+    </message>
+    <message>
+        <source>Nami looks for faces on this phone. Nothing leaves it.</source>
+        <translation>Nami leter etter ansikter på denne telefonen. Ingenting forlater den.</translation>
+    </message>
+    <message>
+        <source>Nami will ask you who is who.</source>
+        <translation>Nami spør deg hvem som er hvem.</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Åpne</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>Start</translation>
+    </message>
+    <message>
+        <source>Scan %1 photos</source>
+        <translation>Skann %1 bilder</translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation>Skann</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>Pause</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>Spill av</translation>
+    </message>
+</context>
+<context>
+    <name>KeysWho</name>
+    <message>
+        <source>Answer taken back</source>
+        <translation>Svaret er angret</translation>
+    </message>
+    <message>
+        <source>Will not be asked again</source>
+        <translation>Blir ikke spurt igjen</translation>
+    </message>
+    <message>
+        <source>Nobody left to name</source>
+        <translation>Ingen igjen å navngi</translation>
+    </message>
+    <message>
+        <source>New faces will wait for you here.</source>
+        <translation>Nye ansikter venter på deg her.</translation>
+    </message>
+    <message>
+        <source>Is this %1?</source>
+        <translation>Er dette %1?</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Hvem er dette?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Nei</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Navn</translation>
+    </message>
+    <message>
+        <source>Ignore</source>
+        <translation>Ignorer</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Senere</translation>
+    </message>
+</context>
+<context>
+    <name>KeysMemories</name>
+    <message>
+        <source>Not enough photos to play</source>
+        <translation>For få bilder til å spille av</translation>
+    </message>
+    <message>
+        <source>Memories appear as your photos add up.</source>
+        <translation>Minner kommer når du har flere bilder.</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPersonPage</name>
+    <message>
+        <source>Open</source>
+        <translation>Åpne</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPhotoPage</name>
+    <message>
+        <source>Not %1</source>
+        <translation>Ikke %1</translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation>Dette er ikke %1</translation>
+    </message>
+    <message>
+        <source>Open in Gallery</source>
+        <translation>Åpne i galleriet</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Del</translation>
+    </message>
+</context>
+<context>
+    <name>KeysNamePage</name>
+    <message>
+        <source>Name</source>
+        <translation>Navn</translation>
+    </message>
+    <message>
+        <source>New name</source>
+        <translation>Nytt navn</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>Velg</translation>
+    </message>
+</context>
 </TS>

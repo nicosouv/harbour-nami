@@ -1,0 +1,17 @@
+# The part of Sailfish.Silica the app touches, for loading its QML on plain
+# Qt 5. Only add what Silica really has. Orientation comes from
+# tst_keyspages.cpp: an enum namespace has to be C++.
+module Sailfish.Silica
+singleton Theme 1.0 Theme.qml
+ApplicationWindow 1.0 ApplicationWindow.qml
+Page 1.0 Page.qml
+CoverBackground 1.0 CoverBackground.qml
+Label 1.0 Label.qml
+Button 1.0 Button.qml
+BackgroundItem 1.0 BackgroundItem.qml
+BusyIndicator 1.0 BusyIndicator.qml
+RemorsePopup 1.0 RemorsePopup.qml
+MenuItem 1.0 MenuItem.qml
+PullDownMenu 1.0 PullDownMenu.qml
+SilicaFlickable 1.0 SilicaFlickable.qml
+TextField 1.0 TextField.qml

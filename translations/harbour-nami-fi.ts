@@ -1838,4 +1838,218 @@
         <translation>Muistot</translation>
     </message>
 </context>
+<context>
+    <name>KeysHomePage</name>
+    <message>
+        <source>People</source>
+        <translation>Ihmiset</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Kuka tämä on?</translation>
+    </message>
+    <message>
+        <source>Memories</source>
+        <translation>Muistot</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Nimeä uudelleen</translation>
+    </message>
+    <message>
+        <source>Same person as</source>
+        <translation>Sama henkilö kuin</translation>
+    </message>
+    <message>
+        <source>Same person as...</source>
+        <translation>Sama henkilö kuin...</translation>
+    </message>
+    <message>
+        <source>Deleting %1</source>
+        <translation>Poistetaan %1</translation>
+    </message>
+    <message>
+        <source>Once more to quit</source>
+        <translation>Paina uudelleen sulkeaksesi</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Asetukset</translation>
+    </message>
+    <message>
+        <source>Delete this person</source>
+        <translation>Poista tämä henkilö</translation>
+    </message>
+    <message>
+        <source>Look for new photos</source>
+        <translation>Etsi uusia kuvia</translation>
+    </message>
+    <message>
+        <source>Never ask about this face</source>
+        <translation>Älä kysy näistä kasvoista</translation>
+    </message>
+    <message>
+        <source>Pick a name</source>
+        <translation>Valitse nimi</translation>
+    </message>
+    <message>
+        <source>See the whole photo</source>
+        <translation>Näytä koko kuva</translation>
+    </message>
+    <message>
+        <source>Hide this memory</source>
+        <translation>Piilota tämä muisto</translation>
+    </message>
+    <message>
+        <source>photo</source>
+        <translation>kuva</translation>
+    </message>
+    <message>
+        <source>photos</source>
+        <translation>kuvaa</translation>
+    </message>
+    <message>
+        <source>Nami could not start</source>
+        <translation>Nami ei käynnistynyt</translation>
+    </message>
+    <message>
+        <source>Your photos, by who is in them</source>
+        <translation>Kuvasi ihmisten mukaan</translation>
+    </message>
+    <message>
+        <source>Nobody has a name yet</source>
+        <translation>Kenelläkään ei ole vielä nimeä</translation>
+    </message>
+    <message>
+        <source>Nami looks for faces on this phone. Nothing leaves it.</source>
+        <translation>Nami etsii kasvoja tässä puhelimessa. Mitään ei lähetetä.</translation>
+    </message>
+    <message>
+        <source>Nami will ask you who is who.</source>
+        <translation>Nami kysyy sinulta, kuka on kuka.</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Avaa</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>Aloita</translation>
+    </message>
+    <message>
+        <source>Scan %1 photos</source>
+        <translation>Tutki %1 kuvaa</translation>
+    </message>
+    <message>
+        <source>Scan</source>
+        <translation>Tutki</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>Tauko</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>Toista</translation>
+    </message>
+</context>
+<context>
+    <name>KeysWho</name>
+    <message>
+        <source>Answer taken back</source>
+        <translation>Vastaus peruttu</translation>
+    </message>
+    <message>
+        <source>Will not be asked again</source>
+        <translation>Ei kysytä uudelleen</translation>
+    </message>
+    <message>
+        <source>Nobody left to name</source>
+        <translation>Kaikki on nimetty</translation>
+    </message>
+    <message>
+        <source>New faces will wait for you here.</source>
+        <translation>Uudet kasvot odottavat täällä.</translation>
+    </message>
+    <message>
+        <source>Is this %1?</source>
+        <translation>Onko tämä %1?</translation>
+    </message>
+    <message>
+        <source>Who is this?</source>
+        <translation>Kuka tämä on?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Kyllä</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Ei</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Nimi</translation>
+    </message>
+    <message>
+        <source>Ignore</source>
+        <translation>Ohita</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Myöhemmin</translation>
+    </message>
+</context>
+<context>
+    <name>KeysMemories</name>
+    <message>
+        <source>Not enough photos to play</source>
+        <translation>Liian vähän kuvia</translation>
+    </message>
+    <message>
+        <source>Memories appear as your photos add up.</source>
+        <translation>Muistoja syntyy, kun kuvia kertyy.</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPersonPage</name>
+    <message>
+        <source>Open</source>
+        <translation>Avaa</translation>
+    </message>
+</context>
+<context>
+    <name>KeysPhotoPage</name>
+    <message>
+        <source>Not %1</source>
+        <translation>Ei ole %1</translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation>Tämä ei ole %1</translation>
+    </message>
+    <message>
+        <source>Open in Gallery</source>
+        <translation>Avaa galleriassa</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Jaa</translation>
+    </message>
+</context>
+<context>
+    <name>KeysNamePage</name>
+    <message>
+        <source>Name</source>
+        <translation>Nimi</translation>
+    </message>
+    <message>
+        <source>New name</source>
+        <translation>Uusi nimi</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>Valitse</translation>
+    </message>
+</context>
 </TS>

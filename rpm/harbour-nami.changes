@@ -1,3 +1,11 @@
+* Tue Dec 29 2026 Nicolas Souveton <souvetonnicolas@gmail.com> 0.9.3-1
+- On the Commodore Callback, an interface of its own, all of it done with the
+  keys: people one at a time, "who is this?" answered with 1, 2 and 3, and
+  memories filling the screen
+- Folders hidden from the gallery are no longer scanned, unless picked by
+  hand: an app that keeps the originals of its photos there had every face
+  counted twice
+
 * Wed Oct 07 2026 Nicolas Souveton <souvetonnicolas@gmail.com> 0.9.2-1
 - A memory card can be added to the scanned folders in one tap from Settings,
   for phones where the folder picker cannot reach it
